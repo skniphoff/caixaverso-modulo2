@@ -1,0 +1,8 @@
+id_pedido,data_hora,status,cpf_cliente,nome_cliente,email_cliente,nome_produto,quantidade,valor_unitario,valor_total_item
+1,25/09/2025 10:30,CONCLUIDO,1111,Sandra,sandra@email.com,Camiseta,2,55.0,110.0
+1,25/09/2025 10:30,CONCLUIDO,1111,Sandra,sandra@email.com,Bone,1,45.0,45.0
+1,25/09/2025 10:30,CONCLUIDO,1111,Sandra,sandra@email.com,Saida de Praia,1,39.9,39.9
+2,25/09/2025 11:15,PAGO,2222,Bernardo,bernardo@email.com,Moletom,1,99.99,99.99
+3,25/09/2025 14:31,PAGO,4444,Saulo,saulo@email.com,Bone,3,45.0,135.0
+4,25/09/2025 15:34,AGUARDANDO_PAGAMENTO,4444,Saulo,saulo@email.com,Camiseta,3,55.0,165.0
+5,23/09/2025 12:00,CONCLUIDO,5555,Maria,maria@email.com,Tenis,1,150.69,150.69
